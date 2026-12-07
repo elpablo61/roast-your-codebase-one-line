@@ -1,0 +1,1 @@
+Our deploy script is a 900-line bash file named deploy_final_v2_REAL.sh, and nobody alive knows what v1 did wrong.
